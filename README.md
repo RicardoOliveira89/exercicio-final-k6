@@ -120,6 +120,12 @@ Acesse a documentação Swagger em [http://localhost:3000/api-docs](http://local
         'checkout status is 200': (r) => r.status === 200,
     });
 ```
+- Houve utilização do check também no arquivo `login.test.js`:
+```
+	check(response, {
+        'login status is 200': (r) => r.status === 200,
+    });
+```
 
 ### TRENDS
 - Trata-se de um tipo de métrica usado para medir e analisar a distribuição de valores ao longo do tempo. No contexto da aplicação o Trend foi utilizado para avaliar o tempo de resposta do `checkout`, como pode-se observar através do trecho de código abaixo onde foi empregado na aplicação:
